@@ -1,4 +1,4 @@
-These options define a circular geofence type, and should be used in the garage_doors section of the config. Each garage door listed in this section must have a geofence type defined.
+These options define a polygon geofence type, and should be used in the garage_doors section of the config. Each garage door listed in this section must have a geofence type defined.
 
 **type**
 * Type: string
